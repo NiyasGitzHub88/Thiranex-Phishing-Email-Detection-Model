@@ -1,0 +1,61 @@
+subject,body,label
+Urgent: verify your bank account now,Your account will be suspended today. Verify your details at http://secure-bank-login.example.invalid immediately.,phishing
+You have won a prize,Congratulations you won a gift card. Claim your prize now using this link http://claim-reward.example.invalid.,phishing
+Unusual sign in attempt,We detected unusual activity. Confirm your password at http://account-check.example.invalid to keep access.,phishing
+Payment failed update details,Your recent payment failed. Update your billing information immediately at http://billing-update.example.invalid.,phishing
+Mailbox storage full,Your mailbox is full. Click here to increase storage and avoid losing messages http://mailbox-space.example.invalid.,phishing
+Action required: delivery fee,Your parcel is on hold. Pay a small delivery fee now at http://parcel-fee.example.invalid.,phishing
+HR salary document,Open the attached salary document and sign in with your company password at http://hr-document.example.invalid.,phishing
+Security alert: password expires,Your password expires in one hour. Login to renew it at http://password-renew.example.invalid.,phishing
+Refund waiting for you,A refund is pending. Submit your card number and account details at http://refund-center.example.invalid.,phishing
+Shared document requires login,A colleague shared a confidential file. Sign in to view it at http://shared-file-login.example.invalid.,phishing
+Final warning account closure,Final warning. Your account will be permanently closed unless you confirm your identity now.,phishing
+Free phone offer,You are selected for a free smartphone. Click the link and enter your personal information to receive it.,phishing
+Tax refund confirmation,Your tax refund is ready. Provide your bank details to receive the transfer immediately.,phishing
+IT support password reset,IT support needs your current password. Reply with your password to complete the reset.,phishing
+Invoice overdue,Your invoice is overdue. Open the payment portal at http://invoice-pay.example.invalid and pay today.,phishing
+Social media verification,Your profile will be disabled. Verify your account immediately at http://blue-check.example.invalid.,phishing
+Cloud account suspended,We noticed a policy violation. Restore your cloud account by entering your credentials at http://cloud-restore.example.invalid.,phishing
+Confidential voice message,You have a secure voice message. Download and login at http://voice-message.example.invalid.,phishing
+Lottery winner notification,You have been selected as a lottery winner. Pay the processing fee to release your cash prize.,phishing
+Bank KYC update,Complete KYC today or your banking service will be blocked. Submit details at http://kyc-fast.example.invalid.,phishing
+Document signature needed,Review and sign this urgent document. Enter your email password to continue.,phishing
+Gift card confirmation,Your gift card is waiting. Claim within 30 minutes or your reward will expire.,phishing
+Payroll account issue,Payroll could not process your salary. Confirm your bank login details using this link.,phishing
+Unrecognized device alert,An unknown device accessed your account. Secure it now by confirming your password.,phishing
+Subscription refund,You are eligible for a refund. Click here and provide your card information.,phishing
+Password reset request,"If this was not you, cancel the request at http://reset-cancel.example.invalid and enter your old password.",phishing
+Customs fee required,Your international package requires customs payment. Pay immediately to prevent return.,phishing
+Admin shared a file,The administrator shared a file. Open the secure link and sign in to view the document.,phishing
+Account verification required,Verify your identity now to avoid account restriction. Use the attached link.,phishing
+Immediate action needed,Your service is at risk. Confirm account details immediately to prevent suspension.,phishing
+Team meeting agenda,"Hello team, please find the agenda for tomorrow's project meeting. We will review milestones and assign tasks.",safe
+Class timetable updated,The updated class timetable is attached. Please check the new room number before Monday.,safe
+Project report feedback,I reviewed your project report and added comments in the shared university drive.,safe
+Lunch plans,Would you like to join us for lunch after the lecture? Let me know what time works.,safe
+Monthly newsletter,"Here is the department newsletter with upcoming events, student achievements and announcements.",safe
+Library book reminder,This is a reminder that the library book you borrowed is due next Friday. Please renew it if needed.,safe
+Assignment submission,Please submit your programming assignment through the usual learning portal before the deadline.,safe
+Conference registration confirmation,Your registration for the research conference is confirmed. The schedule will be emailed next week.,safe
+Invoice receipt,Thank you for your payment. The receipt is attached for your records. Contact our office if you have questions.,safe
+Password changed successfully,"This is a notification that your account password was changed. If you made this change, no action is needed.",safe
+Weekly project update,The development team completed the login page and will begin testing the dashboard tomorrow.,safe
+Doctor appointment reminder,This is a reminder of your appointment on Thursday at 10 AM. Call the clinic if you need to reschedule.,safe
+Travel itinerary,Your travel itinerary is attached. Please review the departure time and gate information.,safe
+Workshop invitation,You are invited to attend our Python workshop next Wednesday in the computer lab.,safe
+Exam schedule,The end semester examination schedule has been published on the student portal.,safe
+Team lunch receipt,Attached is the receipt from today's team lunch for reimbursement processing.,safe
+Document review request,Could you review the draft policy document and send your suggestions by Friday?,safe
+Maintenance notice,The campus network will undergo scheduled maintenance from 11 PM to midnight on Saturday.,safe
+Course feedback survey,Please complete the course feedback survey when convenient. Your responses help improve the class.,safe
+Meeting minutes,"Attached are the minutes from today's meeting, including decisions and action items.",safe
+Order shipped,Your order has shipped. You can view its progress in the retailer app that you normally use.,safe
+Application received,We have received your internship application. Our team will contact shortlisted candidates.,safe
+Family photo,I uploaded the photos from the weekend trip to our shared family album.,safe
+Holiday announcement,The office will remain closed on the public holiday. Normal working hours resume the next day.,safe
+Software update available,A routine software update is available through the official application settings.,safe
+Lab schedule,The electronics laboratory session is moved to Room 204 on Tuesday afternoon.,safe
+Project presentation,Please bring your slides to the project presentation rehearsal at 2 PM tomorrow.,safe
+Payment confirmation,Your payment was processed successfully. The transaction receipt is available in your account.,safe
+Reading material,I am sharing the reading material for this week's lecture. Please read pages 10 to 20.,safe
+Thank you for your help,Thank you for helping with the event yesterday. The team appreciated your support.,safe

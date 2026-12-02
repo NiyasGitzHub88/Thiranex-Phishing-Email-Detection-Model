@@ -1,0 +1,10 @@
+{
+    "accuracy": 0.8667,
+    "training_examples": 45,
+    "testing_examples": 15,
+    "classes": [
+        "phishing",
+        "safe"
+    ],
+    "note": "Metrics are based on a small synthetic educational dataset; they do not represent real-world performance."
+}
